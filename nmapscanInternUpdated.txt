@@ -1,0 +1,76 @@
+# Nmap 7.95 scan initiated Mon Aug  4 19:33:25 2025 as: /usr/lib/nmap/nmap -sS -oN nmapscanIntern.txt 192.168.x.x/24
+Nmap scan report for 192.168.x.x
+Host is up (0.036s latency).
+All 1000 scanned ports on 192.168.98.0 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.1
+Host is up (0.038s latency).
+All 1000 scanned ports on 192.168.98.1 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.2
+Host is up (0.041s latency).
+All 1000 scanned ports on 192.168.98.2 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.3
+Host is up (0.040s latency).
+All 1000 scanned ports on 192.168.98.3 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.4
+Host is up (0.029s latency).
+All 1000 scanned ports on 192.168.98.4 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.5
+Host is up (0.034s latency).
+All 1000 scanned ports on 192.168.98.5 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.6
+Host is up (0.040s latency).
+All 1000 scanned ports on 192.168.98.6 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.7
+Host is up (0.054s latency).
+All 1000 scanned ports on 192.168.98.7 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.8
+Host is up (0.054s latency).
+All 1000 scanned ports on 192.168.98.8 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.9
+Host is up (0.050s latency).
+All 1000 scanned ports on 192.168.98.9 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.10
+Host is up (0.052s latency).
+All 1000 scanned ports on 192.168.98.10 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.11
+Host is up (0.043s latency).
+All 1000 scanned ports on 192.168.98.11 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.12
+Host is up (0.040s latency).
+All 1000 scanned ports on 192.168.98.12 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.13
+Host is up (0.042s latency).
+All 1000 scanned ports on 192.168.98.13 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.168.98.14
+Host is up (0.041s latency).
+All 1000 scanned ports on 192.168.98.14 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
